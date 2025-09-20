@@ -1,0 +1,51 @@
+.container {
+    height: 550px;
+    
+}
+
+.child1 {
+    height: 250px;
+    display: block;
+    margin-bottom: 5px;
+
+}
+
+.child2 {
+    height: 250px;
+    display: block;
+
+}
+
+.subchild1 {
+    display: inline-block;
+    width: 350px;
+    height: 250px;
+    position: relative;
+    margin: 10px;
+
+}
+
+.subchild2 {
+    display: inline-block;
+    width: 350px;
+    height: 250px;
+    position: relative;
+    margin: 10px;
+
+}
+
+img {
+    width: 100%;
+
+}
+
+h3 {
+    color: white;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: black;
+    padding: 10px;
+    margin: 0;
+
+}
